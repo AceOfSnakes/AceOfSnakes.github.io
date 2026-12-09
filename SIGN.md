@@ -7,7 +7,7 @@ Bellow You can find samples for check signed .zip files
 ## On linux
 
 
-check.sh [Download / view](AutoScript/check.sh)
+check.sh [Download / view](scripts/check.sh)
 ```sh
 curl -fsSL https://aceofsnakes.github.io/aceofsnakes.gpg | gpg --dearmor > /tmp/ace.gpg
 for sig in *.zip.asc; do gpgv --keyring /tmp/ace.gpg "$sig" "${sig%.asc}"; done
@@ -16,7 +16,7 @@ rm -f /tmp/ace.gpg
 
 ## On Windows
 
-check.ps1 [Download / view](AutoScript/check.ps1)
+check.ps1 [Download / view](scripts/check.ps1)
 
 Execute ps1 file
 ```
@@ -39,7 +39,7 @@ one line command
 curl -fsSL https://aceofsnakes.github.io/aceofsnakes.gpg | gpg --dearmor > "%TEMP%\ace.gpg" && (for %F in (*.zip.asc) do gpgv --keyring "%TEMP%\ace.gpg" "%F" "%~nF") && del /f /q "%TEMP%\ace.gpg"
 ```
 
-check.cmd [Download / view](AutoScript/check.cmd)
+check.cmd [Download / view](scripts/check.cmd)
 ```cmd
 @echo off
 curl -fsSL https://aceofsnakes.github.io/aceofsnakes.gpg | gpg --dearmor > "%TEMP%\ace.gpg"
