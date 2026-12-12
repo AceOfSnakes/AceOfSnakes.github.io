@@ -10,6 +10,10 @@
 | &nbsp;&nbsp;[avrpioremote-qt5_26.08_arm64-windows-installer.msi](avrpioremote-qt5_26.08_arm64-windows-installer.msi) | 7.1MB | `77c2570ebb24c4ebdfdc193d6544c910cc2916031826e3e4124216e534cd2475` |
 | &nbsp;&nbsp;[avrpioremote-qt5_26.08_x64-windows-installer.msi](avrpioremote-qt5_26.08_x64-windows-installer.msi) | 7.5MB | `536abb55fe75ae1d8e77fd2dcd45d74216dff245dd5c025a7679be8d312b9f5a` |
 | &nbsp;&nbsp;[avrpioremote-qt5_26.08_x86-windows-installer.msi](avrpioremote-qt5_26.08_x86-windows-installer.msi) | 6.6MB | `359863af2b26b92dec839b84f13b42d2052173e3b9cd0da0a7b126dcf02ca2be` |
+| **netrc — v26.12** | **33MB** | |
+| &nbsp;&nbsp;[netrc_26.12_arm64-windows-installer.msi](netrc_26.12_arm64-windows-installer.msi) | 11MB | `f9275c67eb9c965644211d916d50507bbe6ead37580bc4077adfee74ca5ced78` |
+| &nbsp;&nbsp;[netrc_26.12_x64-windows-installer.msi](netrc_26.12_x64-windows-installer.msi) | 12MB | `faf08e6ff9b9bf7c5b8275883dca222b367db9982f7f9859d26125caf1e90ddb` |
+| &nbsp;&nbsp;[netrc_26.12_x86-windows-installer.msi](netrc_26.12_x86-windows-installer.msi) | 11MB | `9a081de50186cc988d0e0dcdbd58099a6fdd4d80b7915be315edd01bd7561cbe` |
 | **netrc — v26.10** | **33MB** | |
 | &nbsp;&nbsp;[netrc_26.10_arm64-windows-installer.msi](netrc_26.10_arm64-windows-installer.msi) | 11MB | `a5fbc778dd00b2f0f9838bf6ed4262a2f08fb0d27ee212ae78806023fadcc57f` |
 | &nbsp;&nbsp;[netrc_26.10_x64-windows-installer.msi](netrc_26.10_x64-windows-installer.msi) | 12MB | `e4bb985d5aa5dcd7d8749e14d8f528145a0f9142392e1b6ec15fec27a744d79a` |
