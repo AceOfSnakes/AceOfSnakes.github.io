@@ -2,9 +2,15 @@
 | File | Size | SHA-256 |
 | :--- | ---: | :--- |
 |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+| **avrpioremote — v26.12** | **1.9MB** | |
+| &nbsp;&nbsp;[avrpioremote_26.12_aarch64.rpm](avrpioremote_26.12_aarch64.rpm) | 943KB | `29449dba153930a59798f620e3676677077feee59f067882b68245deff9faccd` |
+| &nbsp;&nbsp;[avrpioremote_26.12_x86_64.rpm](avrpioremote_26.12_x86_64.rpm) | 996KB | `8a8242057e489d056b03ce2c4be86c5864cd2b00e07dcdf452ad4b7fa53e7c2e` |
 | **avrpioremote — v26.08** | **1.9MB** | |
 | &nbsp;&nbsp;[avrpioremote_26.08_aarch64.rpm](avrpioremote_26.08_aarch64.rpm) | 942KB | `3e3901dfb5847944420e39cf2b31135b5a554adc97c53d9771df87dbd53d9e06` |
 | &nbsp;&nbsp;[avrpioremote_26.08_x86_64.rpm](avrpioremote_26.08_x86_64.rpm) | 994KB | `2a3e1ede5eff138d2fa5bd54e3eeb6c1ee1c2fa2394cdf9aa6a33bb4efd433ab` |
+| **avrpioremote-qt5 — v26.12** | **2.0MB** | |
+| &nbsp;&nbsp;[avrpioremote-qt5_26.12_aarch64.rpm](avrpioremote-qt5_26.12_aarch64.rpm) | 966KB | `d5795b1c8bff1be6c0271e0da7c3f1d662875a19b74134f66b9d11b3162faf05` |
+| &nbsp;&nbsp;[avrpioremote-qt5_26.12_x86_64.rpm](avrpioremote-qt5_26.12_x86_64.rpm) | 1015KB | `8c930bb4f819af5779d0653dcb0564669226880f67233855f51c1fa77b37224d` |
 | **avrpioremote-qt5 — v26.08** | **2.0MB** | |
 | &nbsp;&nbsp;[avrpioremote-qt5_26.08_aarch64.rpm](avrpioremote-qt5_26.08_aarch64.rpm) | 965KB | `5974d1d32d6c88dd5a92819cb79fccfaee2190b0bd99e5786c62dbe7654d3cf2` |
 | &nbsp;&nbsp;[avrpioremote-qt5_26.08_x86_64.rpm](avrpioremote-qt5_26.08_x86_64.rpm) | 1016KB | `1e44e229c0d46fd6992ab8cffb6e47b739915baa46cb1aba164d5ebafb3ce083` |

@@ -1,14 +1,14 @@
 Package: avrpioremote
-Version: 26.08
+Version: 26.12
 Architecture: arm64
 Maintainer: Ace Of Snakes <AceOfSnakesMain@gmail.com>
-Installed-Size: 1873
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglx0, libopengl0, libqt6core6t64 | libqt6core6 (>= 6.4.0), libqt6gui6t64 | libqt6gui6 (>= 6.1.2), libqt6network6t64 | libqt6network6 (>= 6.4.0), libqt6widgets6t64 | libqt6widgets6 (>= 6.3.0), libqt6xml6t64 | libqt6xml6 (>= 6.1.2), libstdc++6 (>= 14)
-Filename: pool/main/avrpioremote_26.08_arm64.deb
-Size: 787904
-MD5sum: fb641f05dfc309a630e55edde836e314
-SHA1: 982334109ac338f71f8fe82c77e60528e5f0dadd
-SHA256: e99b15a8121061e874fa74cd5c4b03db97b2637d3a5183ab35712fbab6c647cc
+Installed-Size: 1902
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglx0, libopengl0, libqt6core6t64 | libqt6core6 (>= 6.4.0), libqt6dbus6t64 | libqt6dbus6 (>= 6.1.2), libqt6gui6t64 | libqt6gui6 (>= 6.1.2), libqt6network6t64 | libqt6network6 (>= 6.4.0), libqt6widgets6t64 | libqt6widgets6 (>= 6.3.0), libqt6xml6t64 | libqt6xml6 (>= 6.1.2), libstdc++6 (>= 14)
+Filename: pool/main/avrpioremote_26.12_arm64.deb
+Size: 790302
+MD5sum: 952d8050d22941199e0cd4c55ae29a04
+SHA1: fec3a3cfac62d21c6c505453392ee65f1afe9fd6
+SHA256: 6e7bad58afc4208b18054d761c8c5904ca21f94ce70aafd635650d1b485be9b4
 Section: misc
 Priority: optional
 Multi-Arch: foreign
@@ -20,16 +20,16 @@ Description: With this software you are able to control your Pioneer receiver fr
 
 Package: avrpioremote-qt5
 Source: avrpioremote
-Version: 26.08
+Version: 26.12
 Architecture: arm64
 Maintainer: Ace Of Snakes <AceOfSnakesMain@gmail.com>
-Installed-Size: 1997
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgl1, libqt5core5t64 | libqt5core5 (>= 5.15.1), libqt5gui5t64 | libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 | libqt5network5 (>= 5.0.2), libqt5widgets5t64 | libqt5widgets5 (>= 5.9.0~beta), libqt5xml5t64 | libqt5xml5 (>= 5.0.2), libstdc++6 (>= 13)
-Filename: pool/main/avrpioremote-qt5_26.08_arm64.deb
-Size: 807884
-MD5sum: 2cc2a1379feedaea04bd38e8de47a038
-SHA1: 788e51ab857270f2c370e7be9daa087769852fd4
-SHA256: 43a0b4d307eb3c32d3a1f05546bfbed5b26b7f9a76280588edd4a21a6209b7eb
+Installed-Size: 1962
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgl1, libqt5core5t64 | libqt5core5 (>= 5.15.1), libqt5dbus5t64 | libqt5dbus5 (>= 5.14.1), libqt5gui5t64 | libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 | libqt5network5 (>= 5.0.2), libqt5widgets5t64 | libqt5widgets5 (>= 5.9.0~beta), libqt5xml5t64 | libqt5xml5 (>= 5.0.2), libstdc++6 (>= 13)
+Filename: pool/main/avrpioremote-qt5_26.12_arm64.deb
+Size: 809658
+MD5sum: ad371a658d9895e0064be6f241d2b4ab
+SHA1: 407c7b18231e0d7b2bbbe06814027c896897b221
+SHA256: ef672a28ce436dc983bbe7a9025c8f1a190260c277f433f330e096d32a40e13d
 Section: misc
 Priority: optional
 Multi-Arch: foreign
