@@ -8,23 +8,23 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Custom Linux APT Package Repository
-Date: Sun, 13 Dec 2026 12:36:56 +0000
+Date: Sun, 13 Dec 2026 18:09:08 +0000
 SHA256:
- ee93468a9eebc1a8053629bc90b993de071e962048cee3c44cb35c991ff33bbd 3532 main/binary-arm64/Packages
- 3d65fab97a5edcc0a4464085d3a33db1e3b4397767ba233b580f2efa68304c9b 1264 main/binary-arm64/Packages.gz
- d1952f2180247b382969ef2cc275aa7efc1272ab96e3e62d24cd5a838ef9da2c 3532 main/binary-amd64/Packages
- 2a1a9d440cbfd40e0974f7f60a483cbaa649995b6a6b89d71fadb14971236468 1265 main/binary-amd64/Packages.gz
+ 67a73569ecffb46582e6dff784446f640b429fad071ea15b762cc4498565fa96 3531 main/binary-arm64/Packages
+ 7daaa52f3021f6e0ceb75967f26297ea0a8f8255714e6be062702254912aaa4a 1263 main/binary-arm64/Packages.gz
+ 0ff97c510b45178b748903a374dfdb74b24975bb8e965da6c10b5d5a4c4dde9b 3531 main/binary-amd64/Packages
+ 10ff4171bb3d36838a2233d439a1fb8d62096fa99102831a7709ac24cb48c31d 1267 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEXyQNmMRfaseh67DGcO/Wp0y6VHQFAmsekXAACgkQcO/Wp0y6
-VHS98Qv/YJ2g4e0cjeae/8pkqIPPoW+jORDAJ+sXDv4oaaynv3XqoM2AM5bphP6N
-lXjrXK2GFIK2AfGJeKcvWPLggDtWN46Chw3i4BGQREeGOM6sP3Tj35JjNreWAWn6
-vRddIct3kFxx8sfl6RQg5xh2IpwxuLXU/WHhvVNhD6QrS0whleZLxGDRLoE17V3d
-iiEZx88FHc5Khc2xrp5ufb9t4d1L040KST61cRKsj1+zCdSor6ZMcbZtCwx1t2Ez
-IbueAZ1v7VCqRV5YdrrBN6ARyZAgN/M4XjRFmCVedPEujf7BBETVPB33NeR1Cjas
-NIcLRvvm1t5awMYgCxbHgGEcR/vdAHkYzz/XDpsDOiWXEaKe9NmPyLT54vQoFYkd
-mHT+I55AwJBc5vMcg1XwdgFA6IB9OJU1TEduiBvsfnfuhmfBb0L5w4FX2svSpxWf
-5PllRzwp65BSZHEAIxoSRb4SrRxWuwv9qC9R8Y8FTpK8Awmk+VkfGlpFTP3i0D2y
-aYZ6IMD6
-=enKO
+iQGzBAEBCAAdFiEEXyQNmMRfaseh67DGcO/Wp0y6VHQFAmse30sACgkQcO/Wp0y6
+VHQEXAwArpjU2oYShgXKL9DwP9Q8RR2UA9clKtoh1CZwpCt14H3tIRU/7REuNF1e
+ECXT+9JR8MonmKJVBoksfAxbaopAKcPkrRb3ItXFnUjaaEPWiwubL+aV1q5fn1o0
+Fcza1CttflsFHw//DKVBGv5zTitpD95t42oejRiEGAG+hyuCvesOPgzIM7HB0HpY
+Lquw+nKShbXNz4cQ58UXTE/DnBYjaRpWPKbqpIJT2zbzzvmmh6rHJBbr4y3i72kf
+1EazHsFQGu3TRngwrUgpMEdk963rlO8g4LY/fykKB3lqnw+IVQMZrRzkFREituaU
+2PE3dleW+FWfDOC6v3gehDoWdl/NgghompasKmaHv0g3/OHj77g7ukNNs41iDBSj
+k+OdhDP2OGMC3NgG+Gulm3TNy4ICwqU/oFEmBMtOdwzpL3eUK5Q0aaAaMiKvA5nw
+wRKLppZTIpBNvkXXBqXaEikUsfx0MEPD7kH3WfWzDwaCb4CQl3HadXzcRbcy1Mnl
+69nbuEKp
+=pTAc
 -----END PGP SIGNATURE-----

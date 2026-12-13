@@ -5,10 +5,10 @@ Maintainer: Ace Of Snakes <AceOfSnakesMain@gmail.com>
 Installed-Size: 2030
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglx0, libopengl0, libqt6core6t64 | libqt6core6 (>= 6.4.0), libqt6dbus6t64 | libqt6dbus6 (>= 6.1.2), libqt6gui6t64 | libqt6gui6 (>= 6.1.2), libqt6network6t64 | libqt6network6 (>= 6.4.0), libqt6widgets6t64 | libqt6widgets6 (>= 6.3.0), libqt6xml6t64 | libqt6xml6 (>= 6.1.2), libstdc++6 (>= 14)
 Filename: pool/main/avrpioremote_26.12_amd64.deb
-Size: 835138
-MD5sum: 67f8138ba7af6202153ee81c3e4d329f
-SHA1: e62545d05be50448c24a29bce17992511079116b
-SHA256: 851b83988f89e20f58634ae83ba7163a120cbcd88fa1490837bc29a3c7c4476d
+Size: 834792
+MD5sum: be22711407d4a860dd95f4abf66452fd
+SHA1: c13cf286bdbe26768f298846888608aea2d0aae6
+SHA256: fc2aef252c42cfe2b7c19fc866e1dc7299cfc1d08df5500cb453b365980c603a
 Section: misc
 Priority: optional
 Multi-Arch: foreign
@@ -23,13 +23,13 @@ Source: avrpioremote
 Version: 26.12
 Architecture: amd64
 Maintainer: Ace Of Snakes <AceOfSnakesMain@gmail.com>
-Installed-Size: 2081
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgl1, libqt5core5t64 | libqt5core5 (>= 5.15.1), libqt5dbus5t64 | libqt5dbus5 (>= 5.14.1), libqt5gui5t64 | libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 | libqt5network5 (>= 5.0.2), libqt5widgets5t64 | libqt5widgets5 (>= 5.9.0~beta), libqt5xml5t64 | libqt5xml5 (>= 5.0.2), libstdc++6 (>= 13)
+Installed-Size: 2085
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgl1, libqt5core5t64 | libqt5core5 (>= 5.15.1), libqt5dbus5t64 | libqt5dbus5 (>= 5.0.2), libqt5gui5t64 | libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 | libqt5network5 (>= 5.0.2), libqt5widgets5t64 | libqt5widgets5 (>= 5.9.0~beta), libqt5xml5t64 | libqt5xml5 (>= 5.0.2), libstdc++6 (>= 13)
 Filename: pool/main/avrpioremote-qt5_26.12_amd64.deb
-Size: 855310
-MD5sum: 6bb0ea49d1c9d982aeed6cad132b2f31
-SHA1: f1d2715b63a59b6c3c7c05a485287675aca21880
-SHA256: 9280c4340755a61b34e17bb97dbb1804a2338305f9fe3a7e0d942b50b27ab2b0
+Size: 855986
+MD5sum: b5964fc026e3c7689ef6ef74c3392468
+SHA1: 8ba1491413b74b248b652d50d5ac78445b1aaf45
+SHA256: 626c7f529a9130d28ab99ec4158a99d549498583da5010d48a03721561f3d477
 Section: misc
 Priority: optional
 Multi-Arch: foreign

@@ -5,10 +5,10 @@ Maintainer: Ace Of Snakes <AceOfSnakesMain@gmail.com>
 Installed-Size: 1902
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglx0, libopengl0, libqt6core6t64 | libqt6core6 (>= 6.4.0), libqt6dbus6t64 | libqt6dbus6 (>= 6.1.2), libqt6gui6t64 | libqt6gui6 (>= 6.1.2), libqt6network6t64 | libqt6network6 (>= 6.4.0), libqt6widgets6t64 | libqt6widgets6 (>= 6.3.0), libqt6xml6t64 | libqt6xml6 (>= 6.1.2), libstdc++6 (>= 14)
 Filename: pool/main/avrpioremote_26.12_arm64.deb
-Size: 790302
-MD5sum: 952d8050d22941199e0cd4c55ae29a04
-SHA1: fec3a3cfac62d21c6c505453392ee65f1afe9fd6
-SHA256: 6e7bad58afc4208b18054d761c8c5904ca21f94ce70aafd635650d1b485be9b4
+Size: 790066
+MD5sum: 386f4660d58b312a022f61ba9077bb0a
+SHA1: fe94a5331c59f85c254490e03309c6f1e8328fca
+SHA256: 18099e0298f783f92fee77f871b309b8572613ad0d0098ca911177bdff22e6ed
 Section: misc
 Priority: optional
 Multi-Arch: foreign
@@ -24,12 +24,12 @@ Version: 26.12
 Architecture: arm64
 Maintainer: Ace Of Snakes <AceOfSnakesMain@gmail.com>
 Installed-Size: 1962
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgl1, libqt5core5t64 | libqt5core5 (>= 5.15.1), libqt5dbus5t64 | libqt5dbus5 (>= 5.14.1), libqt5gui5t64 | libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 | libqt5network5 (>= 5.0.2), libqt5widgets5t64 | libqt5widgets5 (>= 5.9.0~beta), libqt5xml5t64 | libqt5xml5 (>= 5.0.2), libstdc++6 (>= 13)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgl1, libqt5core5t64 | libqt5core5 (>= 5.15.1), libqt5dbus5t64 | libqt5dbus5 (>= 5.0.2), libqt5gui5t64 | libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 | libqt5network5 (>= 5.0.2), libqt5widgets5t64 | libqt5widgets5 (>= 5.9.0~beta), libqt5xml5t64 | libqt5xml5 (>= 5.0.2), libstdc++6 (>= 13)
 Filename: pool/main/avrpioremote-qt5_26.12_arm64.deb
-Size: 809658
-MD5sum: ad371a658d9895e0064be6f241d2b4ab
-SHA1: 407c7b18231e0d7b2bbbe06814027c896897b221
-SHA256: ef672a28ce436dc983bbe7a9025c8f1a190260c277f433f330e096d32a40e13d
+Size: 809908
+MD5sum: 0426088f8e99c6fb39869c5cb11d9eaa
+SHA1: 5f238854412beca22a3606511bf8111f244b7002
+SHA256: 1251ccb0f878c875f53297c2468a5bd25fa2568611a09c31b13fc2b55521ea5a
 Section: misc
 Priority: optional
 Multi-Arch: foreign
